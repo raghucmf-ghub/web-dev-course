@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Node.js and Express",
+    "content": "Node.js lets us run JavaScript on the server, and Express makes building REST APIs super easy with routes and middleware.",
+    "author": "Aarav Sharma",
+    "category": "Backend",
+    "createdDate": "2026-11-20T10:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Understanding REST APIs and CRUD Operations",
+    "content": "CRUD stands for Create, Read, Update, and Delete. In REST APIs, these map to POST, GET, PUT, and DELETE HTTP methods.",
+    "author": "Priya Nair",
+    "category": "Web Development",
+    "createdDate": "2026-11-22T14:15:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "How to Test APIs Using Postman",
+    "content": "Postman helps backend developers send HTTP requests with JSON bodies and inspect status codes like 200, 201, 400, and 404.",
+    "author": "Rohan Verma",
+    "category": "Tools",
+    "createdDate": "2026-11-25T09:00:00.000Z"
+  }
+]
